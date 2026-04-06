@@ -1,0 +1,5 @@
+{
+  "name": "Análisis de Ventas",
+  "description": "A modern dashboard for analyzing sales data from Excel and CSV files with dynamic filters and KPIs.",
+  "requestFramePermissions": []
+}
